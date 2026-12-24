@@ -4,6 +4,8 @@ A model that flags people who should be checked for diabetes. It is a learning p
 
 **Try it:** [diabetesriskapp.streamlit.app](https://diabetesriskapp.streamlit.app)
 
+**Note on the online demo:** it is trained on 50 sample rows, not the full data. The results below come from the notebook, not the demo.
+
 ## Data
 
 The Pima Indians Diabetes data (UCI, through Kaggle): 768 women of Pima Indian heritage, aged 21 or older.
